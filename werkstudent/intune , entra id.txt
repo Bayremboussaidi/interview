@@ -1,0 +1,25 @@
+
+1. Warum verwendet ein Unternehmen Intune?
+
+„Mit Intune kann ein Unternehmen seine Geräte zentral verwalten. Zum Beispiel kann die IT-Abteilung Software installieren, Updates verteilen und Sicherheitseinstellungen konfigurieren.“
+
+2. Braucht man Active Directory, wenn man Intune verwendet?
+
+„Nein, nicht unbedingt. Ein Unternehmen kann Intune zusammen mit Microsoft Entra ID verwenden, ohne einen klassischen Domänencontroller zu haben.“
+
+3. Was ist der Unterschied zwischen Entra ID und Intune?
+
+„Entra ID verwaltet Benutzerkonten und Zugriffe. Intune verwaltet die Geräte, zum Beispiel Laptops und Smartphones.“
+
+4. Warum verwendet ein Unternehmen sowohl Active Directory als auch Intune?
+
+„Active Directory verwaltet die Benutzer und Computer in einer klassischen Unternehmensdomäne. Intune übernimmt die zentrale Verwaltung der Geräte. Beide Systeme können zusammenarbeiten.“
+
+5. Kann ein Laptop gleichzeitig mit Active Directory und Entra ID verbunden sein?
+
+„Ja. Das nennt man Hybrid Join. Der Computer gehört zur klassischen Active-Directory-Domäne und ist gleichzeitig mit Microsoft Entra ID verbunden.“
+
+6. Kann Intune 50 Laptops gleichzeitig konfigurieren?
+
+„Ja. Wenn die Geräte in Intune registriert und entsprechend eingerichtet sind, kann die IT-Abteilung Anwendungen, Einstellungen und Sicherheitsrichtlinien zentral auf viele Geräte verteilen.“
+
