@@ -1,0 +1,22 @@
+
+
+Aufgabe                         | Klassische Komponente              | Cloud-Komponente
+--------------------------------|------------------------------------|----------------------------------
+Benutzer und Gruppen verwalten  | Active Directory (AD)              | Microsoft Entra ID
+Benutzer authentifizieren      | Domain Controller (DC)             | Microsoft Entra ID
+Windows-Richtlinien konfigurieren | GPO                              | Microsoft Intune
+Geräte verwalten                | AD / GPO / MECM                    | Microsoft Intune
+Neue Laptops einrichten         | Manuelle Installation / Imaging    | Windows Autopilot
+Software installieren           | GPO / MECM (SCCM)                  | Microsoft Intune
+Namen in IP-Adressen auflösen   | DNS                                | Azure DNS / Cloud-DNS
+IP-Adressen vergeben            | DHCP                               | DHCP / Cloud-Netzwerkdienste
+Dateien speichern und teilen    | File Server                        | SharePoint Online / OneDrive
+Netzwerkverkehr schützen        | Netzwerk-Firewall                  | Azure Firewall / Cloud-Firewall
+Geräte-Firewall konfigurieren   | GPO                                | Microsoft Intune
+Geräte vor Viren schützen       | Windows Defender / Antivirus       | Microsoft Defender
+Festplatten verschlüsseln       | BitLocker (über GPO)               | BitLocker (über Intune)
+Fernzugriff ermöglichen         | VPN                                | Azure VPN Gateway / VPN
+E-Mails verwalten               | Exchange Server                    | Exchange Online
+Chat und Videokonferenzen       | Skype for Business (historisch)    | Microsoft Teams
+Zugriffe kontrollieren          | AD-Gruppen und Berechtigungen      | Conditional Access / Entra ID
+Identitäten synchronisieren     | Active Directory                  | Entra Connect Sync (Hybrid)
