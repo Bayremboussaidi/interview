@@ -1,0 +1,68 @@
+
+1 - zuerst frage ich die genauer fehler meldung , prufe die wlan oder den lan kabel 
+
+die ip adress von laptop , and adress von router , schaue ob sie entsprechend zu einander sind ( ob nicht , prufe den dhcp 
+
+der router ) 
+
+dann dokumentiere ich alles im ticket , und ob ich es nicht weiter kommen frage nach hilfe oder weiter leiten zu die nachste it supp group
+
+
+2 - falls es on promises ist ( prufe die adress ip , dhcp , prufe ob das laptop ist geschrieben in die active directory ) oder prufe auch die datein 
+
+ob korrekt sind ( benutzer , passwort )
+
+falls cloud , ( schaue an benutzer , passwort )  microsoft enta id errors , schaue ob die hardware hash ist in windows  autopilot vorhanden
+
+
+3 - prufe die kabel verbindung
+
+4 - lan ist mit kabel  / wlan ist flexibel , drohtlos
+
+
+5 - die eindeutige adress , das jede gerate im netzwerk verzeichnet
+
+6 - ein public adress konnte von jede gerate im internet zugegrieft werden , wahrend privat adress gehort zu einem netzwerk , und hat keine direct gateway zu offen internet cnx
+
+
+7 -netz dhcp ist diesnt , die adresses zu gerate gibt
+
+8 - dns ubersetzt namen wie google.com zu ip adresses
+ 
+9 - def gateway , gilt als verbindung zwischen private netzwerk und internet
+
+10 - subnetmask , ist ist protokol , die priv adresses organisien kann , bezeichnet welche ip adress , zu welche subnetzwerk gehort
+
+
+11- mac adress ist eindeutig adress von die hardware 
+
+12 - tcp ist verbindungsorientiert protokol , der auf zuverlassigkeit fokus , wahrend udp ist verbindungslos protokol auf geschwindigkeit fokus und wenig auf fokus liegt , ob die packet angekommen oder nicht sind
+
+18
+13 - ping uberpruft die verbindung zwischen laptop and router ( es sendet packet und wartet auf antwort von die router , wie viel packet , und verlusst sind ) 
+
+14 ipconfig all zeig dir alle befehl
+
+15 
+
+16 prufe den dns 
+
+17 prufe die installiert driver , ( schaue ob der drucker vorhanden in activ dir ist im fall on promises , und schaue ob es im windows autopilot ist falls cloud arcjitecture gibt )
+
+
+18 vpn , virtuale priv network , erlaubt mitarebiter ein sicherer remote zugang zu den unternehmensnetzwerk
+
+
+19 ich prufe ob der benutzer konto vorhanden ist im active directory , prufe die gpo richtlinien , 
+
+20 ein switch verbindet  gerate in einem privat netzwerk , router verbindet privat netzwerk 
+
+21 , firewall schutzt der netzwerk von milewares und virus , unberechnet zugriff
+
+
+22 ping timeout , rechnet die antwort von router
+
+23 ? 
+
+24 , frage nach die genauer fehlermeldung , versuche die probleme einzugrenzen  , und prufe schritt fur schritt die verbindungen und dokumentiere alles gleichzeitig  
+

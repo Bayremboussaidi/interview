@@ -1,0 +1,93 @@
+
+was ist mac adress ? 
+
+
+eindeutig hardware  adress , Sie wird verwendet, um ein Gerät innerhalb eines lokalen Netzwerks (LAN) zu identifizieren.
+
+( exp : A4:5E:60:12:AB:9F ) 
+
+
+
+********************
+
+
+TCP  UDP ?
+
+
+tcp  : verbindungsorientiert  protokol , der fur eine  zuverlassiger DatenUbertragung  sorgt
+
+
+UDP : verbindungslos  protokol , der um eine schnelle ubertragung  als  um garantie der zustellung  der datenpacket kummert
+
+
+
+
+**************
+
+
+keine internet ? 
+
+frage ich zuerts nach die genauer fehler meldung  / prufe : wlan oder lan /  ip adress ob es gultig ist vom DHCP server
+
+  / das standard gateway  / den DNS server
+
+
+
+****
+
+
+ipconfig /all = Überblick über die gesamte Netzwerkkonfiguration.  ( ip adress , mac adress  , Subnetzmaske  , standard gateway , DNS server ) 
+
+
+
+ping google.com    (  pruft  verbindung  und DNS  ) 
+
+
+ping 8.8.8.8	Prüft die Netzwerkverbindung
+
+
+
+nslookup, ping    ( Website cannot be reached	 )
+
+
+computer slow  	    ( task  manager ) 
+
+
+
+Du möchtest prüfen, ob Port 443 erreichbar ist. Was verwendest du?   (  Test-NetConnection server -Port 443   ) 
+
+
+
+
+********
+
+
+LAN ?  eine  kabelgebunden  netzwerkverbindung  , LAN  ist stabiler
+
+WLAN ?  drahtlos  netzwerkverbindung , mehr  flexibilitat  biete 
+
+
+
+
+
+****
+
+
+adress IP  ?    ist eindeutig  adress in einem  netzwerk , die eine gerate  mit  einem IP netzwerk  identifiziert  und erreicht  werden kann
+
+
+
+
+****
+
+
+
+offentlich  IP adress ?  ist  im internet  routbar , und kann zur kommunikation  mit  dem internet  verwendet sein
+
+
+priv IP  adress ?   wird  innerhalb  eines privaten  Netzwerk   verwendet  und nicht uber  das offentliche  internet erreichbar
+
+
+
+
+

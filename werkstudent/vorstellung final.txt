@@ -1,38 +1,212 @@
-Guten Tag, vielen Dank für die Einladung. Ich freue mich sehr, heute hier zu sein und Sie kennenzulernen.
+Guten Tag, vielen Dank für die Einladung. Ich freue mich sehr, 
+heute hier zu sein und Sie kennenzulernen.
 
-Mein Name ist Bayrem Boussaidi, ich bin 25 Jahre alt und studiere derzeit Angewandte Informatik im Master
- an der Fachhochschule Erfurt. Parallel dazu arbeite ich daran, meine Deutschkenntnisse weiter zu verbessern.
+Mein Name ist Bayrem Boussaidi. Ich studiere derzeit Angewandte Informatik im Master
+ an der Fachhochschule Erfurt und verbessere parallel dazu meine Deutschkenntnisse.
 
-Ich komme aus Tunesien. Dort habe ich Softwareentwicklung und Informationssysteme an der TEK-UP University
- in Tunis studiert.
+Ich komme aus Tunesien. Dort habe ich Softwareentwicklung und Informationssysteme an
+ der TEK-UP University in Tunis studiert. Anschließend habe ich in zwei Unternehmen an verschiedenen IT-Projekten mitgearbeitet.
 
-Ich habe bereits in zwei Unternehmen gearbeitet und dabei an verschiedenen IT-Projekten teilgenommen
+Bei Global ENR war mein Hauptprojekt eine interne HR-Management-Plattform. Sie 
+automatisiert viele Aufgaben der Personalabteilung. Mitarbeiter können zum Beispiel
+ Arbeitsverträge erstellen, Anwesenheitslisten importieren und Anfragen über ein Ticketsystem
+ einreichen. Dadurch wurde die Arbeit der Personalabteilung deutlich erleichtert und die Arbeitsbelastung reduziert.
+ Für die Entwicklung habe ich Java und Spring Boot im Backend und Angular im Frontend verwendet.
 
-Bei Global ENR war mein Hauptprojekt eine interne HR-Management-Plattform. Sie automatisiert verschiedene
- Aufgaben der Personalabteilung. Zum Beispiel können Mitarbeiter Arbeitsverträge erstellen, Anwesenheitslisten
- importieren und Anfragen über ein Ticketsystem einreichen. Dadurch wurde die Arbeitsbelastung der
- Personalabteilung um etwa 40 Prozent reduziert.
+Ich habe mich dort auch um die technische Seite gekümmert. Ich habe die Server für die Personalabteilung vorbereitet, 
+die benötigte Software installiert,  die Datenverbindung konfiguriert. das Zeiterfassungsgerät mit dem Server 
+verbunden, die IP-Adresse überprüft und den passenden Treiber installiert.
 
-Für die Entwicklung habe ich Java und Spring Boot im Backend sowie Angular im Frontend verwendet.
- Außerdem habe ich die Anwendung mit Docker containerisiert und bereitgestellt.
 
-Zusätzlich habe ich bei MyLoc Agency an einer Plattform für Autovermietungen mitentwickelt. Kunden können 
-dort Buchungsanfragen stellen, die von der jeweiligen Agentur angenommen oder abgelehnt werden können.
 
-Bei einer erfolgreichen Buchung erhält der Kunde automatisch eine Bestätigungs-E-Mail mit einem PDF-Vertrag 
-und einem QR-Code.
 
-Außerdem habe ich einen KI-Chatbot integriert, der Kunden bei ihren Fragen unterstützt.
 
-Bei diesen Projekten war ich nicht nur für die technische Entwicklung zuständig. Ich habe auch regelmäßig
- mit den Unternehmen kommuniziert, Feedback aufgenommen und die Anwendungen entsprechend angepasst.
 
-Dadurch habe ich gelernt, auf die Bedürfnisse verschiedener Nutzer einzugehen, Probleme systematisch zu
- lösen und mich schnell in neue Systeme einzuarbeiten.
+Bei MyLoc Agency habe ich an einer Plattform für Autovermietungen mitentwickelt, mit Java Spring Boot und Angular,
+ Keycloak für die Sicherheit und WebSockets für Echtzeitbenachrichtigungen, die den Buchungsprozess automatisieren.
 
-Besonders interessant finde ich an Ihrer Stelle die Kombination aus IT-Support, technischen Aufgaben und 
-der Optimierung von IT-Prozessen. Ich sehe darin eine gute Möglichkeit, meine bisherigen Kenntnisse
- einzubringen und gleichzeitig praktische Erfahrungen in weiteren IT-Bereichen zu sammeln.
+Kunden können darüber Buchungsanfragen stellen. Danach kann die Agentur die Anfragen annehmen oder ablehnen.
+ Bei einer erfolgreichen Buchung erhält der Kunde automatisch einen Zahlungslink. Anschließend bekommt er 
+automatisch einen Buchungsvertrag mit QR-Code und allen Details.
+zusatzlich habe ich einen Chatbot mit der OpenAI-API als separaten Microservice mit FastAPI umgesetzt. 
+Dadurch mussten die Mitarbeiter der Autovermietungen weniger Standardfragen beantworten.
 
-Das war ein kurzer Überblick über meinen bisherigen Weg und meine Erfahrungen. Vielen Dank für Ihre
- Aufmerksamkeit. Ich beantworte gerne Ihre Fragen.
+Also, in beiden Projekten habe ich direkt mit den Unternehmen gesprochen, ihr Feedback regelmäßig aufgenommen
+ und die Anwendungen entsprechend angepasst.
+
+Daraus habe ich gelernt, Kundenbedürfnisse zu verstehen, Probleme Schritt für Schritt zu analysieren und 
+mich schnell in ein neues System einzuarbeiten.
+
+
+
+
+
+
+
+
+Besonders interessant finde ich an Ihrer Stelle die Kombination aus IT-Support, technischen Aufgaben und der Optimierung von 
+IT-Prozessen. Die Unterstützung bei der Prozessoptimierung, die Bearbeitung von Support-Anfragen, die Aufbereitung von Hardware
+ für den Außendienst und die selbstständige Bearbeitung wiederkehrender Aufgaben passen gut zu meinen bisherigen Erfahrungen. 
+Ich arbeite gerne strukturiert und zuverlässig und möchte in diesen Bereichen weiter dazulernen.
+
+Vielen Dank für Ihre Aufmerksamkeit. Ich beantworte gerne Ihre Fragen.
+
+
+
+
+
+
+
+
+
+*****************************************************************************************
+
+
+
+
+Szenario 1: Anwesenheitslisten – Global ENR
+
+1. Server vorbereiten
+- Ich habe die Arbeitsumgebung auf dem Server eingerichtet.
+- Ich habe die MySQL-Datenbank  eingerichtet 
+- Ich habe Benutzer und Zugriffsrechte konfiguriert.
+
+
+2. Software installieren
+- Ich habe Java und Spring Boot installiert.
+- Ich habe die benötigten Abhängigkeiten installiert.
+- Ich habe die JavaScript-Abhängigkeiten für das Frontend installiert.
+
+
+
+
+
+
+
+3. hard disk konfigurieren
+- Ich habe die  HardDisk - partitionen aufgeteilt.
+- System, Anwendung und Daten wurden getrennt gespeichert.
+
+(  c:  windows betrieb  / d  anwendung dependecies   /  e:   mysql  daten and backups  ) 
+
+->  ich habe die daten  , anwendungen  , die daten  getrennt gespeichert , dadurch 
+   wurde die architektur sichbarer und die wartung einfacher
+
+
+
+Ich habe die Datenbank in mehrere Tabellen aufgeteilt, damit die Informationen übersichtlich gespeichert werden.
+- Mitarbeiter-Tabelle: Hier speichere ich die Mitarbeiterdaten, zum Beispiel Name und Abteilung. Jeder Mitarbeiter hat eine eindeutige ID (id_mitarbeiter).
+- Anwesenheit-Tabelle: Die zweite Tabelle heißt „Anwesenheit“ und enthält die Zeiterfassungsdaten der Mitarbeiter.
+- Verbindung: Über die id_mitarbeiter verbinde ich die Anwesenheitsdaten mit dem richtigen Mitarbeiter.
+
+
+
+
+
+
+
+4. Zeiterfassungsgerät verbinden  und getestet 
+
+Zuerst habe ich die IP-Adresse des Zeiterfassungsgeräts überprüft. 
+Danach habe ich den Treiber installiert. 
+Anschließend habe ich mit dem ping-Befehl getestet, ob das Gerät erreichbar ist. 
+So konnte ich die Verbindung zum Server überprüfen
+
+
+
+
+5. Anwendung testen
+- Ich habe eine echte Monatsdatei importiert.
+- Ich habe die berechneten Arbeitsstunden mit einer manuellen Berechnung verglichen.
+- Ich habe Sonderfälle getestet, zum Beispiel fehlende Einträge und Pausenzeiten.
+
+
+6. Ergebnis
+- Die Personalabteilung kann die Excel-Datei jeden Monat selbstständig hochladen.
+- Der Ablauf funktioniert stabil und spart Zeit.
+
+
+
+
+
+7 - Herausforderung ? 
+
+* Einige Mitarbeiter haben manchmal zweimal hintereinander ausgestempelt oder vergessen,
+ richtig ein- oder auszustempeln
+
+- Deshalb habe ich eine zusätzliche Funktion in Java entwickelt. Sie überprüft die Zeitstempel 
+und berücksichtigt den ersten Einstempelzeitpunkt 
+als Arbeitsbeginn und den letzten Ausstempelzeitpunkt als Arbeitsende. 
+( so konnte die arbeitszeit einfach  berechnet werden )
+
+
+
+
+
+
+***************************************************************
+
+
+GLOAB Enr
+
+
+
+- ich war  software entwickler fur beide projekte , und habe allein sie entwickelt  , 
+ich wurde dabei von erfahrenen leiter  des  unternehmens  begleitetet 
+  Ich hatte regelmäßige Meetings mit ihm, um den Fortschritt zu besprechen und Feedback zu bekommen
+
+
+
+
+------------
+
+
+* Wie funktioniert die Zahlung?   wir  habe stripe benutzt
+
+
+-----------
+
+
+* Warum ein separater Microservice?
+
+ 
+ Chatbot unabhängig von der Hauptanwendung. 
+Man kann ihn ändern oder abschalten, ohne dass die Buchungen betroffen sind
+
+
+
+
+
+---------
+
+
+* Herausforderung ? 
+
+kund hatte  manchmal solange auf die agentur antwort warten , nach anfragen ? 
+
+-> ich habe  eine  benachrichtigungssystem  auf mehrer  Kanälen gebaut  , sobald eine anfrage kommt 
+ benachrichtigung , erscheint sofort eine Benachrichtigung im Profil der Agentur, dafür habe
+ ich WebSockets genutzt wird gleichzeitig email  und whatsup  nachrichten  gesendet 
+
+
+
+
+
+------------------****************
+
+
+Meine Fragen ? 
+
+
+1. „Könnten Sie mir etwas mehr über die Abteilung erzählen, in der ich arbeiten werde?“
+
+2. „Welche konkreten technischen Aufgaben werde ich übernehmen und mit welchen Systemen 
+werde ich arbeiten?“
+
+
+
+3- Gibt es Möglichkeit, meine Masterarbeit bei Bosch in Zusammenarbeit mit Ihrer Abteilung zu schreiben?“
+
+
+
+
