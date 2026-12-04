@@ -1,4 +1,4 @@
-Guten Tag, vielen Dank für die Einladung. Ich freue mich sehr, 
+no Guten Tag, vielen Dank für die Einladung. Ich freue mich sehr, 
 heute hier zu sein und Sie kennenzulernen.
 
 Mein Name ist Bayrem Boussaidi. Ich studiere derzeit Angewandte Informatik im Master
@@ -29,7 +29,7 @@ Kunden können darüber Buchungsanfragen stellen. Danach kann die Agentur die An
  Bei einer erfolgreichen Buchung erhält der Kunde automatisch einen Zahlungslink. Anschließend bekommt er 
 automatisch einen Buchungsvertrag mit QR-Code und allen Details.
 zusatzlich habe ich einen Chatbot mit der OpenAI-API als separaten Microservice mit FastAPI umgesetzt. 
-Dadurch mussten die Mitarbeiter der Autovermietungen weniger Standardfragen beantworten.
+Dadurch mussen die agenturen  weniger Standardfragen beantworten.
 
 Also, in beiden Projekten habe ich direkt mit den Unternehmen gesprochen, ihr Feedback regelmäßig aufgenommen
  und die Anwendungen entsprechend angepasst.
