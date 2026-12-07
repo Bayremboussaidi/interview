@@ -22,6 +22,17 @@
 --------
 
 
+Active Directory: Lokale Benutzer, Computer und Netzwerke verwalten.
+
+
+Entra ID: Cloud-Benutzer und Zugriffe auf Online-Anwendungen verwalten.
+
+
+
+-------
+
+
+
 
 2- anmelden problem  beim  Cloud  / on promises 
 
@@ -263,6 +274,18 @@ Lizenz: Hat der Benutzer die erforderliche Microsoft-365-Lizenz?
 
 --------
 
+
+Was bedeutet Domain-joined?
+
+Der Computer ist Mitglied der Active-Directory-Domäne. Der Benutzer meldet sich mit seinem
+Domänenkonto an, 
+
+und die Gruppenrichtlinien  GPO  gelten
+
+
+
+
+------
 
 
 

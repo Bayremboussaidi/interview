@@ -73,7 +73,8 @@ WLAN ?  drahtlos  netzwerkverbindung , mehr  flexibilitat  biete
 ****
 
 
-adress IP  ?    ist eindeutig  adress in einem  netzwerk , die eine gerate  mit  einem IP netzwerk  identifiziert  und erreicht  werden kann
+adress IP  ?    ist eindeutig  adress in einem  netzwerk ,
+ die eine gerate  mit  einem IP netzwerk  identifiziert  und erreicht  werden kann
 
 
 

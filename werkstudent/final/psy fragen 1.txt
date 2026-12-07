@@ -1,6 +1,6 @@
 
 
-* was  weisst du uber uns ? 
+* was  weisst du uber uns ?   Was wissen Sie über unser Unternehmen / Bosch Building Technologies?
 
 
 
@@ -18,7 +18,82 @@
 
 
 
+-----------
+
+
+
+*  warum  mochten Sie  bei Bosch arbeiten ? 
+
+
+
+- Bosch ist eines der bekanntesten Unternehmen der Welt und steht für Qualität, 
+   Innovation und Zuverlässigkeit.
+
+
+- Die Bosch-Gruppe ist international tätig und in verschiedenen Bereichen aktiv,
+    zum Beispiel Mobilität, Industrietechnik und Gebäudetechnik.
+
+
+- Die Bosch-Gruppe ist international tätig und in verschiedenen Bereichen aktiv, 
+   zum Beispiel Mobilität, Industrietechnik und Gebäudetechnik.
+
+
+Was mich besonders interessiert, ist die Kombination aus IT-Support, Hardware und 
+Prozessoptimierung.
+
+Außerdem finde ich es spannend, die Techniker bei ihrer täglichen Arbeit zu unterstützen.
+
+
+
+
+-------
+
+Was wissen Sie über unseren Standort in Arnstadt?
+
+
+Ich weiß, dass der Standort Arnstadt Techniker und Mitarbeiter bei ihrer
+ täglichen Arbeit unterstützt.
+
+
+
+
 ------
+
+
+
+
+
+* Möchten Sie langfristig bei Bosch bleiben?
+
+
+
+- Ja, auf jeden Fall, wenn die Zusammenarbeit gut funktioniert.
+
+- Ich möchte nicht nur kurzfristig arbeiten, sondern mich fachlich
+    weiterentwickeln und mehr Verantwortung übernehmen.
+
+
+
+
+--------
+
+
+
+3. Warum Bosch in Arnstadt?
+
+
+
+
+
+
+Bosch ist ein internationales Unternehmen mit sehr gutem Ruf. Die Aufgaben passen genau zu mir:
+ IT-Support, Prozesse und Hardware. Ich wohne und studiere in Erfurt, Arnstadt ist für mich gut 
+erreichbar. Ich möchte mich langfristig bei Ihnen weiterentwickeln.
+
+
+
+---------
+
 
 
 * money ? 
@@ -36,7 +111,9 @@
 
 
 
-Warum Bosch Sicherheitssysteme?
+* Warum Bosch Sicherheitssysteme?
+
+
 
 
 
@@ -62,7 +139,8 @@ also durch meine bisherigen erfahrung mit servers , software system , problem so
 ----------
 
 
-warum  ich ? 
+*  warum  ich ? 
+
 
 
 
@@ -234,5 +312,32 @@ Ich konnte selbstständig arbeiten und habe viel gelernt, technisch und im Konta
 Nein, ich arbeite gern vor Ort, besonders am Anfang bei der Einarbeitung.
  Remote-Arbeit später ist
 ein Vorteil, aber kein Muss.
+
+
+
+
+
+-----------
+
+
+
+
+*  unterschied zwischen  Hardwate  / software  support IT ? 
+
+
+
+- Alles, was man physisch anfassen kann: PC, Laptop, Bildschirm, Tastatur, Maus,
+    RAM, SSD, Kabel und Drucker.
+
+
+
+
+
+- Software Support
+
+Betriebssysteme, Programme, Treiber, Updates, Benutzerkonten und Anwendungen.
+
+Beispiel: Windows startet nicht richtig, Outlook funktioniert nicht oder ein Programm stürzt ab.
+
 
 
