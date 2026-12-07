@@ -1,68 +1,307 @@
 
-1 - zuerst frage ich die genauer fehler meldung , prufe die wlan oder den lan kabel 
-
-die ip adress von laptop , and adress von router , schaue ob sie entsprechend zu einander sind ( ob nicht , prufe den dhcp 
-
-der router ) 
-
-dann dokumentiere ich alles im ticket , und ob ich es nicht weiter kommen frage nach hilfe oder weiter leiten zu die nachste it supp group
+1 - netzwerk problm ? 
 
 
-2 - falls es on promises ist ( prufe die adress ip , dhcp , prufe ob das laptop ist geschrieben in die active directory ) oder prufe auch die datein 
+- zuerst frage ich nach die genauer fehlermeldung   /  prufe ich ob die wlan - lan verbindung 
+  funktioniert
 
-ob korrekt sind ( benutzer , passwort )
+   prufe die ip  adresses des laptops und das standardGateway 
+   
+   kontrolliere ob die  ip konfiguration korrekt  ust und ob DHCP  funktionniert
 
-falls cloud , ( schaue an benutzer , passwort )  microsoft enta id errors , schaue ob die hardware hash ist in windows  autopilot vorhanden
-
-
-3 - prufe die kabel verbindung
-
-4 - lan ist mit kabel  / wlan ist flexibel , drohtlos
-
-
-5 - die eindeutige adress , das jede gerate im netzwerk verzeichnet
-
-6 - ein public adress konnte von jede gerate im internet zugegrieft werden , wahrend privat adress gehort zu einem netzwerk , und hat keine direct gateway zu offen internet cnx
+   dokumentiere alles schritte  im ticket um in zukunft zu vermeiden . wenn ich das problem nicht weiterkommen kann
+   leite ich das ticket an die nachste  support ebene weiter
 
 
-7 -netz dhcp ist diesnt , die adresses zu gerate gibt
 
-8 - dns ubersetzt namen wie google.com zu ip adresses
+ ( wlan - lan verbindung  / adress + dhcp + standardGateway  richtig konfiguriert  /   dokumentiere alles im ticket  )
+
+
+
+
+--------
+
+
+
+2- anmelden problem  beim  Cloud  / on promises 
+
+
  
-9 - def gateway , gilt als verbindung zwischen private netzwerk und internet
-
-10 - subnetmask , ist ist protokol , die priv adresses organisien kann , bezeichnet welche ip adress , zu welche subnetzwerk gehort
-
-
-11- mac adress ist eindeutig adress von die hardware 
-
-12 - tcp ist verbindungsorientiert protokol , der auf zuverlassigkeit fokus , wahrend udp ist verbindungslos protokol auf geschwindigkeit fokus und wenig auf fokus liegt , ob die packet angekommen oder nicht sind
-
-18
-13 - ping uberpruft die verbindung zwischen laptop and router ( es sendet packet und wartet auf antwort von die router , wie viel packet , und verlusst sind ) 
-
-14 ipconfig all zeig dir alle befehl
-
-15 
-
-16 prufe den dns 
-
-17 prufe die installiert driver , ( schaue ob der drucker vorhanden in activ dir ist im fall on promises , und schaue ob es im windows autopilot ist falls cloud arcjitecture gibt )
+ bei on promises  , - prufe ( benutzer namen , passwort )  / kontrolliere ob das  konto 
+                     in Activ Directory  vorhanden  aktiv ist    
+                    
+                 - ob der laptop mit der domane kontroller verbunden  ist ( cmd ... , t9olk kenou connecte ou nn )
 
 
-18 vpn , virtuale priv network , erlaubt mitarebiter ein sicherer remote zugang zu den unternehmensnetzwerk
 
 
-19 ich prufe ob der benutzer konto vorhanden ist im active directory , prufe die gpo richtlinien , 
-
-20 ein switch verbindet  gerate in einem privat netzwerk , router verbindet privat netzwerk 
-
-21 , firewall schutzt der netzwerk von milewares und virus , unberechnet zugriff
 
 
-22 ping timeout , rechnet die antwort von router
+bei cloud  :  - ich  prufe das  benutzer konto  in microsoft  entra ID / internetverbindung / DNS-konfiguration
 
-23 ? 
+              - kontrolliere microsoft entra ID , ob das benutzerkonto  existiert ist 
+              - ich  prufe  auch  Anmeldefehler  / MFA -probleme  
+              -  prufen  den harrdware - hash  in Autopilot 
 
-24 , frage nach die genauer fehlermeldung , versuche die probleme einzugrenzen  , und prufe schritt fur schritt die verbindungen und dokumentiere alles gleichzeitig  
+ ( internetVerbindung  + DNS -knfiguration  /  entra ID  /  microsoft entra ID / MFA - probleme  / 
+
+    prufen   Hardware-hash ) 
+
+
+
+
+-------------
+
+
+
+* Was prüfen Sie, wenn ein Gerät keine Netzwerkverbindung hat?
+
+
+
+kabelverbindung  /   netzwerkeinstellungen 
+
+
+
+
+-------------
+
+
+
+* Was ist der Unterschied zwischen LAN und WLAN?
+
+
+
+- LAN : ist eine verbindung uber ein Netzwerkkabel  / 
+
+    WLAN :  ist eine drahtlose  Netzwerkverbindung  
+
+
+
+-----------
+
+
+* ip adress 
+
+ 
+- eindeutige  adress , die ein  gerat indentifiziert
+
+
+
+---------
+
+
+* unterschied zwischen  offentlich  / priv ip adress ? 
+
+
+- offentliche  adress  :  kann  uber internet erreichbar sein
+
+- privat adress  : ist nur innerhalb eines privaten  Netzwerks verwendet
+
+
+
+
+--------
+        
+
+* DHCP ? 
+
+
+- netzwerkdienst  , der geraten   automatisch IP - adressen gibt
+
+
+
+
+--------
+
+
+* was  ist DNS ?
+
+
+- dns uberstetzt  domainnamen ( wie google .com ) in ip adressen 
+
+
+
+-------
+
+
+* was ist default  Gateway ? 
+
+
+
+- router , verbindet  ein lokales netzwerk mit anderen  netzwerken 
+
+
+
+
+-------
+
+
+* subnetzmaske  ? 
+
+
+- die  subnetzmaske zeigt , welcher  teil einer ip adresse zum netzwerk gehort 
+
+
+
+-----
+
+
+* mac adress ? 
+
+
+
+
+- hardware adress , wird verwendet um ein  gerat innerhalb eines lokalen 
+
+ Netzwerks  zu identifizieren   ( tnajm tal9aha  m3awda f netzwerk okhra  ) 
+
+
+
+-------
+
+
+TCP  / UDP  ? 
+
+
+tcp : verbindungsorientiert  protokol , fur ein zuverlassig datenubertragung sorgt
+
+udp : verbindungsloses  protokol , fur geschwindigkeit und keine garantie der datenubertragung sorgt
+
+
+
+-------
+
+
+* ping ? 
+
+
+- mit ping  prufe ich , ob ein anderes gerat im netzwerk erreichbar ist 
+
+also der  befehl sendet  Datenpakete  und wartet auf eine antwort 
+
+
+
+
+
+
+* ipconfig / all ? 
+
+- zeigt all die  netzwerkkonfiguration  meines  computers ( zb : ip adress , mac -@ , dns server , gateway )
+
+
+
+---------
+
+
+
+VPN ? 
+
+
+virtual priv  network , ermoglicht die mitarbeiter einen sicheren zugriff auf das 
+ unternehmensnetzwerk
+
+
+
+
+--------
+
+
+
+* Was ist eine Firewall?
+
+
+
+- ist  Netzwerkverkehr  , Sie schützt das Netzwerk vor unerlaubten Zugriffen
+
+
+
+------------
+
+
+
+
+* Wie gehen Sie allgemein bei einem technischen Problem vor? 
+
+
+
+
+- „Zuerst frage ich nach der genauen Fehlermeldung und versuche, das Problem einzugrenzen. 
+
+. Danach prüfe ich die möglichen Ursachen Schritt für Schritt. und  dokumentiere alles
+
+Wenn ich nicht weiterkomme, frage ich einen Kollegen oder leite das Ticket weiter.
+
+
+
+-------------
+
+
+
+* Was prüfen Sie, wenn ein Mitarbeiter keinen Zugriff auf eine Ressource hat?
+
+
+- pruf ob das  benutzerkonto  in active direktory  vorhanden ist 
+
+ gruppenmitgliedschaft  / berechtigung  / die  gpo s 
+
+
+
+
+
+
+beim  cloud : 
+
+Benutzerkonto: Ist das Konto in Microsoft Entra ID vorhanden und aktiv?
+Anmeldung: Gibt es Anmeldefehler oder Probleme mit MFA (Multi-Faktor-Authentifizierung)?
+Gruppen: Ist der Benutzer Mitglied der richtigen Gruppen?
+Berechtigungen: Hat der Benutzer die notwendigen Zugriffsrechte auf die Ressource?
+Lizenz: Hat der Benutzer die erforderliche Microsoft-365-Lizenz?
+
+
+
+
+
+--------
+
+
+
+
+
+
+Thema	Merke dir
+DHCP	          Vergibt automatisch IP-Adressen
+DNS	         Übersetzt Domainnamen in IP-Adressen
+Default Gateway	 Verbindet verschiedene Netzwerke
+Subnetzmaske	 Trennt Netzwerk- und Geräteanteil einer IP-Adresse
+Switch	Verbindet  Geräte in einem lokalen Netzwerk
+Router          	Verbindet verschiedene Netzwerke
+Firewall	Kontrolliert den Netzwerkverkehr
+VPN	         Ermöglicht einen sicheren Fernzugriff
+Autopilot	  Unterstützt die automatische Einrichtung von Windows-Geräten
+Active Directory	Verwaltet Benutzer, Computer und Gruppen in einer Domäne
+Entra ID	   Verwaltet Benutzer und Identitäten in der Cloud
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
