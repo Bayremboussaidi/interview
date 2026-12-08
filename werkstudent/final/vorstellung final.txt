@@ -79,6 +79,7 @@ Szenario 1: Anwesenheitslisten – Global ENR
 - Ich habe Benutzer und Zugriffsrechte konfiguriert.
 
 
+
 2. Software installieren
 - Ich habe Java und Spring Boot installiert.
 - Ich habe die benötigten Abhängigkeiten installiert.
