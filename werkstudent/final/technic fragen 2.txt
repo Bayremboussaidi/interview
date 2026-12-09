@@ -1,0 +1,181 @@
+
+* wie  dok sie  wenn problem .. ? 
+
+- wenn problem  auftratt , notiere ich alles , was ich gepruft habe , und 
+
+ was mir geholfen  habe , damit kollegen spater schnell die losung finden 
+
+
+
+- Wenn ich das Problem selbst nicht lösen kann, dokumentiere ich den aktuellen 
+
+  Stand und die bisherigen Schritte. Danach eskaliere ich das Ticket an das zuständige 
+
+   Team oder frage einen erfahrenen Kollegen um Hilfe.
+
+
+
+
+---------
+
+
+
+Haben Sie mit Ticketsystemen gearbeitet?   ( Status: To Do, In Progress, Done   , im ticket )
+
+
+- ja jira , ich habe  tickets erstellt   , bearbeitet 
+
+ - „Ja, ich habe während meiner Arbeit bei MyLoc mit Jira gearbeitet. Dort habe ich Aufgaben
+    und Tickets erstellt, bearbeitet und aktualisiert. Ich habe auch Kommentare geschrieben, 
+    den Status aktualisiert und Feedback von meinem Teamleiter und der Agentur aufgenommen.
+
+
+
+
+
+---------------
+
+
+* Ein Kollege meldet: „Mein Laptop startet nicht.“ Was tun Sie?
+
+
+
+- frage nach genauer  fehler meldung  + prüfe ich die einfachen Dinge: Netzteil und Akku, Steckdose,
+       Strom trennen und neu starten, externe Geräte abziehen.
+
+
+- prüfe ich, ob es ein Software- oder Hardwareproblem ist.
+
+-  Falls nötig, stelle ich ein Ersatzgerät bereit, damit der Kollege weiterarbeiten kann.
+
+
+- zum  schluss , dokumentiere ich alles im  ticket 
+
+
+
+
+------------
+
+
+* Wie erklären Sie jemandem ohne IT-Kenntnisse eine technische Lösung?
+
+
+
+- Ich vermeide Fachbegriffe und erkläre in kurzen schritt  fur schritt  , was ich 
+   gemacht habe und was die Person tun muss
+
+
+
+------------
+
+
+* Was wissen Sie über die Bosch Sicherheitssysteme Montage und Service GmbH 
+  und über Building Technologies?
+
+
+-------------
+
+
+* Wie unterstützen Sie einen Techniker, der unterwegs ein Problem hat?
+
+
+
+- Ich höre zuerst genau zu und lasse mir das Problem schildern,
+
+   am besten mit  foto , oder genauer  fehlermeldung
+
+
+ - falls ich nicht losen kann , versuche ihm eine neue gerate vorzubereiten 
+
+   um die zeit zu sparen
+
+
+
+
+--------
+
+
+* how  delete  smthg permenantly ?
+
+, nicht nur normal gelöscht, sondern sicher, zum Beispiel mit einem Reset mit
+  vollständigem Löschen oder einem speziellen Löschwerkzeug
+
+
+
+--------
+
+
+
+* Wie bleiben Sie unter Zeitdruck ruhig? 
+
+
+- versuche  probleme einzigrenzen 
+
+- setzt prioritat fur aufgabe , was soll ich dringend tun 
+   und was  kann warten 
+
+
+
+----------------
+
+
+
+
+* wie  arbeiten Sie in neu  unternehmensProgramm  ein ?
+
+
+- Ich lese die Anleitungen. Ich probiere das Programm selbst aus. 
+   Bei Fragen frage ich meine Kollegen. So lerne ich schnell, damit zu arbeiten
+
+
+
+
+----------------
+
+
+*  Was würden Sie tun, wenn Ihnen eine Aufgabe nicht gefällt? 
+
+
+- Ich erledige sie trotzdem zuverlässig und sorgfältig, da jede aufgabe gehort  zum Job
+   wenn es ein problem enthalt , die ich nicht weiterkommen kann 
+ spreche mit mit meiner  leiter
+
+
+
+-------------
+
+
+* Wie verhält es sich in Prüfungsphasen?
+
+- ich plane  prufungen fruher , meine studium ist modulbar auch , und sage bescheid ,
+  wenn ich  weniger zeit  habe 
+
+ so kann das team  einplanen , dass ich dieser  zeit weniger verfugbar bin
+
+
+
+
+-------------
+
+
+* wie lange kannst  du bleiben ? 
+
+
+- ICH HABE NOCH 3 semesters in meinem master , ich freue mich darauf 
+  wenn wir  zusammenarbeiten konnen
+
+
+
+----------
+
+
+* Sind Sie nicht überqualifiziert?
+
+
+- Nein. Ich möchte so viel wie möglich lernen und mich einarbeiten und weiterentwickeln.
+   Praxis im Unternehmen ist für mich der beste Weg, und ich übernehme gern auch einfachere Aufgaben.
+ 
+
+----------
+
+
