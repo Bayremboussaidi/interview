@@ -20,6 +20,60 @@
 
 
 
+1. System überprüfen
+   
+   CPU, RAM und Festplattenspeicher messen.
+2. Prozesse analysieren
+   
+   Welche Programme verbrauchen besonders viele Ressourcen?
+3. Grenzwerte vergleichen
+   
+   Beispielsweise RAM-Auslastung über 90 %.
+4. Ursache eingrenzen
+   
+   Chrome, mehrere Programme oder ein anderes Problem identifizieren.
+5. Lösung testen
+   
+   Programme schließen und Auslastung erneut messen.
+
+
+
+
+----------
+
+
+1. Warum haben Sie dieses Projekt entwickelt?
+
+„Ich wollte lernen, wie man typische IT-Probleme systematisch analysiert und wiederkehrende 
+Aufgaben automatisiert.
+
+
+
+
+
+2. Wie funktioniert Ihr Skript?
+
+„Zuerst sammelt das Skript Informationen über das System. Danach überprüft es die CPU- und 
+RAM-Auslastung sowie den verfügbaren Festplattenspeicher. Anschließend analysiert es die 
+laufenden
+ Prozesse und erstellt einen Report mit möglichen Auffälligkeiten
+
+
+
+
+
+
+
+13. Was ist der Unterschied zwischen RAM und Festplattenspeicher?
+
+„Der RAM ist der Arbeitsspeicher. Er wird von laufenden Programmen verwendet und ist temporär.
+ Die Festplatte speichert Daten dauerhaft, auch wenn der Computer ausgeschaltet ist.“
+
+
+
+
+
+
 Haben Sie mit Ticketsystemen gearbeitet?   ( Status: To Do, In Progress, Done   , im ticket )
 
 

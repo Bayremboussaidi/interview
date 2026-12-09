@@ -1,0 +1,33 @@
+
+
+„Ich habe vor Kurzem ein persönliches Projekt entwickelt. Dabei habe 
+ich ein Bash-Skript geschrieben, das mögliche Ursachen für einen langsamen Laptop analysiert.
+
+Das Skript arbeitet in mehreren Schritten:
+
+Zuerst überprüft es die Systemressourcen, also die CPU-, RAM- und hard-disk
+
+
+Danach analysiert es die laufenden Prozesse und sortiert sie nach ihrem Ressourcenverbrauch.
+ So kann ich zum Beispiel erkennen, ob Chrome oder ein anderes Programm besonders viel 
+Arbeitsspeicher oder CPU-Leistung verbraucht.
+
+
+Im dritten Schritt vergleicht das Skript die Ergebnisse mit bestimmten Grenzwerten.
+
+
+Zum Beispiel: Wenn der RAM zu 95 Prozent ausgelastet ist, überprüft es, welche Programme besonders
+ viel Speicher verbrauchen.
+
+
+Wenn Chrome beispielsweise 3 GB RAM verwendet und gleichzeitig mehrere andere Programme geöffnet 
+sind, kann das ein Hinweis auf die Ursache sein.
+
+Zum Schluss erstellt das Skript einen Report mit den auffälligen Werten und möglichen Ursachen.
+
+Mein Ziel war es, die Fehlersuche zu automatisieren und typische Performance-Probleme schneller
+ einzugrenzen.
+
+
+
+
