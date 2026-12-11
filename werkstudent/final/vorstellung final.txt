@@ -1,4 +1,4 @@
-no Guten Tag, vielen Dank für die Einladung. Ich freue mich sehr, 
+ Guten Tag, vielen Dank für die Einladung. Ich freue mich sehr, 
 heute hier zu sein und Sie kennenzulernen.
 
 Mein Name ist Bayrem Boussaidi. Ich studiere derzeit Angewandte Informatik im Master
@@ -11,13 +11,26 @@ Bei Global ENR war mein Hauptprojekt eine interne HR-Management-Plattform. Sie
 automatisiert viele Aufgaben der Personalabteilung. Mitarbeiter können zum Beispiel
  Arbeitsverträge erstellen, Anwesenheitslisten importieren und Anfragen über ein Ticketsystem
  einreichen. Dadurch wurde die Arbeit der Personalabteilung deutlich erleichtert und die Arbeitsbelastung reduziert.
- Für die Entwicklung habe ich Java und Spring Boot im Backend und Angular im Frontend verwendet.
-
-Ich habe mich dort auch um die technische Seite gekümmert. Ich habe die Server für die Personalabteilung vorbereitet, 
-die benötigte Software installiert,  die Datenverbindung konfiguriert. das Zeiterfassungsgerät mit dem Server 
-verbunden, die IP-Adresse überprüft und den passenden Treiber installiert.
+ (Für die Entwicklung habe ich Java und Spring Boot im Backend und Angular im Frontend verwendet.)
 
 
+
+***
+
+Ich habe mich dort auch um die technische Seite gekümmert. Ich habe den Windows-Rechner der Personalabteilung als internen Server 
+vorbereitet, die benötigte Software installiert und die Verbindung zur MySQL-Datenbank konfiguriert. Außerdem habe ich das 
+Zeiterfassungsgerät mit dem Rechner verbunden, die IP-Adresse überprüft und den passenden Treiber installiert.
+
+Die Anwendung läuft mit Docker und Docker Compose. Für die Bereitstellung und Aktualisierung habe ich Jenkins mit einer CI/CD-Pipeline 
+verwendet. Wenn die Personalabteilung eine Änderung brauchte, konnte ich den Code aktualisieren und die neue Version über Jenkins bereitstellen.
+ Über SSH konnte ich den Rechner der Personalabteilung auch aus der Ferne erreichen und aktualisieren.
+
+
+
+**
+
+
+( ssh : secure shell , allow u securely cnx to remote servers )
 
 
 
@@ -80,6 +93,7 @@ Szenario 1: Anwesenheitslisten – Global ENR
 
 
 
+
 2. Software installieren
 - Ich habe Java und Spring Boot installiert.
 - Ich habe die benötigten Abhängigkeiten installiert.
@@ -103,7 +117,8 @@ Szenario 1: Anwesenheitslisten – Global ENR
 
 
 Ich habe die Datenbank in mehrere Tabellen aufgeteilt, damit die Informationen übersichtlich gespeichert werden.
-- Mitarbeiter-Tabelle: Hier speichere ich die Mitarbeiterdaten, zum Beispiel Name und Abteilung. Jeder Mitarbeiter hat eine eindeutige ID (id_mitarbeiter).
+- Mitarbeiter-Tabelle: Hier speichere ich die Mitarbeiterdaten, zum Beispiel Name und Abteilung.
+ Jeder Mitarbeiter hat eine eindeutige ID (id_mitarbeiter).
 - Anwesenheit-Tabelle: Die zweite Tabelle heißt „Anwesenheit“ und enthält die Zeiterfassungsdaten der Mitarbeiter.
 - Verbindung: Über die id_mitarbeiter verbinde ich die Anwesenheitsdaten mit dem richtigen Mitarbeiter.
 
@@ -115,10 +130,12 @@ Ich habe die Datenbank in mehrere Tabellen aufgeteilt, damit die Informationen �
 
 4. Zeiterfassungsgerät verbinden  und getestet 
 
+
 Zuerst habe ich die IP-Adresse des Zeiterfassungsgeräts überprüft. 
 Danach habe ich den Treiber installiert. 
 Anschließend habe ich mit dem ping-Befehl getestet, ob das Gerät erreichbar ist. 
 So konnte ich die Verbindung zum Server überprüfen
+
 
 
 

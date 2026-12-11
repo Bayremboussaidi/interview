@@ -1,0 +1,43 @@
+
+******
+
+- Public key = the lock.
+- Private key = the key that proves you are allowed to open it.
+
+
+******
+
+
+
+
+
+
+1. SSH-Server auf dem HR-Rechner installieren.
+2. Jenkins auf meinem Laptop installieren.
+3. SSH-Schlüsselpaar auf meinem Laptop erstellen.
+4. Öffentlichen Schlüssel auf dem HR-Rechner hinterlegen.
+5. Privaten Schlüssel in Jenkins Credentials speichern.
+6. Anwendung lokal auf meinem Laptop entwickeln.
+7. Code und Jenkinsfile auf GitHub hochladen.
+8. Jenkins mit dem Git-Repository verbinden.
+9. Jenkins-Pipeline starten.
+10. Jenkins verbindet sich über SSH.
+11. Jenkins führt Deployment-Befehle remote aus.
+12. Neue Version auf dem HR-Rechner bereitstellen.
+
+
+
+" Zuerst installiere ich den SSH-Server auf dem Rechner der 
+Personalabteilung und Jenkins auf meinem Laptop. Dann erstelle 
+ich auf meinem Laptop zwei SSH-Schlüssel. Den öffentlichen Schlüssel
+ speichere ich auf dem Rechner der Personalabteilung und den privaten Schlüssel in Jenkins.
+
+Danach entwickle ich die Anwendung auf meinem Laptop und lade den Code
+ mit dem Jenkinsfile auf GitHub hoch. Anschließend verbinde ich Jenkins
+ mit GitHub und starte die Pipeline. Jenkins verbindet sich über SSH mit 
+dem Rechner der Personalabteilung und führt dort die Befehle für 
+die Aktualisierung aus. So kann ich die Anwendung aus der Ferne aktualisieren.
+
+
+
+
