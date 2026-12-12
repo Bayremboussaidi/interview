@@ -7,7 +7,7 @@
 
    prufe die ip  adresses des laptops und das standardGateway 
    
-   kontrolliere ob die  ip konfiguration korrekt  ust und ob DHCP  funktionniert
+   kontrolliere ob die  ip konfiguration korrekt  ist  und ob DHCP  funktionniert
 
    dokumentiere alles schritte  im ticket um in zukunft zu vermeiden . wenn ich das problem nicht weiterkommen kann
    leite ich das ticket an die nachste  support ebene weiter
@@ -94,7 +94,7 @@ kabelverbindung  /   netzwerkeinstellungen
 * ip adress 
 
  
-- eindeutige  adress , die ein  gerat indentifiziert
+- eindeutige  adress , die ein  gerat  indentifiziert
 
 
 
@@ -291,7 +291,7 @@ und die Gruppenrichtlinien  GPO  gelten
 
 
 
-Thema	Merke dir
+	   
 DHCP	          Vergibt automatisch IP-Adressen
 DNS	         Übersetzt Domainnamen in IP-Adressen
 Default Gateway	 Verbindet verschiedene Netzwerke

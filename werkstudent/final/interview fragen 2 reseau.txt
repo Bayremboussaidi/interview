@@ -43,7 +43,7 @@ ipconfig /all = Überblick über die gesamte Netzwerkkonfiguration.  ( ip adress
 ping google.com    (  pruft  verbindung  und DNS  ) 
 
 
-ping 8.8.8.8	Prüft die Netzwerkverbindung
+ping 8.8.8.8	( Prüft die Netzwerkverbindung )
 
 
 
@@ -74,6 +74,7 @@ WLAN ?  drahtlos  netzwerkverbindung , mehr  flexibilitat  biete
 
 
 adress IP  ?    ist eindeutig  adress in einem  netzwerk ,
+
  die eine gerate  mit  einem IP netzwerk  identifiziert  und erreicht  werden kann
 
 

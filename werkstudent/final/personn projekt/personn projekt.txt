@@ -1,0 +1,45 @@
+
+
+Neben meinen beruflichen Projekten habe ich auch einige persönliche Projekte entwickelt.
+
+zb 
+
+Ich habe ein Shell-Skript geschrieben, das mögliche Ursachen für einen langsamen Laptop 
+analysiert und wiederkehrende Aufgaben automatisiert.
+
+Zuerst  , es überprüft  den RAM-Verbrauch und den verfügbaren Disk Space
+
+Danach analysiert es  die Ressourcennutzung der laufende Prozesse, zum Beispiel CPU und RAM 
+
+Anschließend werden die Ergebnisse direkt im Terminal angezeigt. 
+
+
+So kann man wissen ,  welche Anwendungen besonders viele Ressourcen verbrauchen
+ und möglicherweise den Laptop verlangsamen.
+
+
+
+*********
+
+
+
+
+
+Ich wollte Probleme mit langsamen PCs analysieren und wiederkehrende Aufgaben automatisieren.
+
+Mein Skript hat zwei Hauptfunktionen:
+
+**1. Systemanalyse:**
+Es überprüft die CPU-Auslastung, den Arbeitsspeicher und den freien Festplattenspeicher.
+
+**2. Prozessanalyse:**
+Es zeigt die laufenden Prozesse und erkennt, welche Anwendungen besonders viele Ressourcen verbrauchen.
+
+
+
+
+Am Ende Die Ergebnisse werden direkt im Terminal angezeigt. Dort sehe ich die CPU-Auslastung, 
+den RAM-Verbrauch und die Prozesse, die besonders viele Ressourcen verbrauchen
+
+
+********

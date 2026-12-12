@@ -25,14 +25,15 @@ Zeiterfassungsgerät mit dem servr verbunden, die IP-Adresse überprüft und den
 Die Anwendung läuft mit Docker und Docker Compose. Für die Bereitstellung und Aktualisierung habe ich Jenkins mit einer 
 CI/CD-Pipeline verwendet.
 
-Wenn die Personalabteilung eine Änderung brauchte, konnte ich den Code aktualisieren
- und die neue Version über Jenkins bereitstellen. Dafür habe ich SSH verwendet, 
+Wenn die Personalabteilung eine Änderung brauchte, ich kann den Code aktualisieren
+ und die neue Version über Jenkins bereitstellen. 
+Dafür habe ich SSH verwendet, 
 um eine sichere Verbindung zum Server der Personalabteilung herzustellen. 
 So konnte Jenkins die neue Version automatisch auf dem Server bereitstellen.
 
 
 **
-
+ 
 
 ( ssh : secure shell , allow u securely cnx to remote servers )
 
@@ -190,7 +191,7 @@ ich wurde dabei von erfahrenen leiter  des  unternehmens  begleitetet
 ------------
 
 
-* Wie funktioniert die Zahlung?   wir  habe stripe benutzt
+* Wie funktioniert die Zahlung?   wir  haben stripe benutzt
 
 
 -----------

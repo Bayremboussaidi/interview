@@ -165,8 +165,9 @@ Haben Sie mit Ticketsystemen gearbeitet?   ( Status: To Do, In Progress, Done   
 
 - versuche  probleme einzigrenzen 
 
-- setzt prioritat fur aufgabe , was soll ich dringend tun 
-   und was  kann warten 
+- setzt prioritat fur aufgabe ,nach  dringlichkeiten , dabei berucksichtige ich auch wie viel mitarbeiter 
+
+ konnnen  davon betroffen  sind
 
 
 
@@ -192,7 +193,7 @@ Haben Sie mit Ticketsystemen gearbeitet?   ( Status: To Do, In Progress, Done   
 
 - Ich erledige sie trotzdem zuverlässig und sorgfältig, da jede aufgabe gehort  zum Job
    wenn es ein problem enthalt , die ich nicht weiterkommen kann 
- spreche mit mit meiner  leiter
+   spreche mit mit meiner  leiter
 
 
 
