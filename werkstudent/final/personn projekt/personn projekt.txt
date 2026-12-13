@@ -4,18 +4,36 @@ Neben meinen beruflichen Projekten habe ich auch einige persönliche Projekte en
 
 zb 
 
-Ich habe ein Shell-Skript geschrieben, das mögliche Ursachen für einen langsamen Laptop 
-analysiert und wiederkehrende Aufgaben automatisiert.
-
-Zuerst  , es überprüft  den RAM-Verbrauch und den verfügbaren Disk Space
-
-Danach analysiert es  die Ressourcennutzung der laufende Prozesse, zum Beispiel CPU und RAM 
-
-Anschließend werden die Ergebnisse direkt im Terminal angezeigt. 
+ich habe eine script  shell geschrieben , die die moglicher  ursachen  fur einen  langsamen laptop  analysiert 
+sie uberpruft  den ressourceSystemen , z.b  , die  CPU auslastungen  , das  RAM verbrauch , anschliessend sie zeigt die 
+anwendungen  im terminal an  , die moglicherweise  den  laptop  verlangsamen
+ 
 
 
-So kann man wissen ,  welche Anwendungen besonders viele Ressourcen verbrauchen
- und möglicherweise den Laptop verlangsamen.
+
+
+
+
+#!/bin/bash
+
+echo "===== CPU-AUSLASTUNG ====="
+ps aux --sort=-%cpu | head -n 6    ( Die fünf Prozesse mit der höchsten CPU-Auslastung anzeigen )  
+
+echo "===== RAM-VERBRAUCH ====="
+
+free -h   ( verfügbaren Arbeitsspeicher anzeigen  ) 
+
+ps aux --sort=-%mem | head -n 6   ( die  5  prozesse , mit dem  hochsten  RAM  - verbrauch  anzeigen )
+
+df -h
+
+
+
+
+
+
+
+ps aux  ( zeigt  die  laufenden  prozesse und  ihre  RessourceNutzungen  ) 
 
 
 

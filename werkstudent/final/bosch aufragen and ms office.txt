@@ -1,0 +1,121 @@
+
+
+* wie gehen  Sie mit schutzen daten ? 
+
+
+
+- ich halte  mich an den  datenschutz  ( follow rules protect )  
+
+  ich greife  nur auf notige  daten zu 
+
+
+
+------------------
+
+
+* was  ist dir bei support  wichtig ? 
+
+
+- freundlichkeit 
+
+dokumentation  , problem ist gelost , wenn der nutzer  wider arbeiten kann
+
+und das  ticket  sauber geschlossen  ist
+
+
+---------------
+
+* wenn weiter  leiten ? 
+
+
+- wenn problem  nicht  weiter kommen 
+
+ + viele  nutzern  betroffen sind , dann ich leite das ticket weiter
+
+
+
+------------
+
+
+* welche  idees  konnen Sie  in der it  abteilung einbringen ? 
+
+
+
+
+
+
+-  ich habe die stelle beschreib  auf ihre  website angeschaut  , die prozessoptimier  + 
+
+  gerat-Vorbereitung  umfasst , daher uberlege  ich mir , an eine  checkliste  zu erstellen , und
+
+  gleichzeitig  eine  shell script  zu schreiben , um keine schritte ubersehen wird die  das prozess  ausfuhren wird
+
+
+allerdings  muss ich erst  die arbeitsablauf  verstehen , um eine konkrete  verbesserung  machen zu konnen 
+
+
+shell script fur :
+( z.b   , software install   ,  die  netzwerk  konfiguration  kontrollieren )
+
+
+
+
+--------------
+
+
+* Aufbereitung  gerat ? 
+
+
+
+- softw  installation  / windows  installation  /  gerat uberprufen  
+
+ funktionstesten  durchfuhren 
+
+
+
+
+--------
+
+
+
+* praktisch erfahr  im hardware ? 
+
+
+
+
+
+also  meine praktish  erfahrung mit hardware  war immer weniger als mit  software , 
+allerdings hatte ich auch einige hardware aufgabe  gemacht bei meinem damaligen unternehmen ( wie 
+zeiterfassungsgerat mit server verbunden  , server vorbereit , passende softwares install + passend treiber
+ Außerdem habe ich das Betriebssystem eingerichtet.
+
+auch privat beschaftige ich mich  mit hardware , ich habe meine  laptop vielmals formatiert und mich  um die 
+verwaltung  und  disk-partitions  gekummert 
+
+
+daruber hinaus habe ich eine script  shell geschrieben , die die ursachen von langsamen laptop analysiert 
+es  uberpruft  den RAM verbrauch , und  CPU  auslastungen  der  laufenden  prozessus
+anschliessend  werden  die ergibnisse  direkt  im terminal  angezeigt
+
+
+
+
+------
+
+
+* kannst  du 20 h / woche  arbeiten ? 
+
+
+- ich besitze  tunesische natinalitat , und verfuge uber eine gultigen  aufenthalt , der mich berichtigt
+bis 20 h / woche  wahrend  der vorlesungszeit  , und voll zeit zu arbeiten  wahrend der 
+vorlesungsfreier
+
+
+
+-------------
+
+
+
+
+
+
